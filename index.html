@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="student management.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mitr:wght@200;300;400;500;600;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+
+</head>
+
+<body>
+  <header>
+    <h1>Student System</h1>
+  </header>
+  <main>
+    <section class="container">
+      <div class="card">
+        <h3>Add New Student</h3>
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Name">
+
+        <label>Age</label>
+        <input type="number" id="age" placeholder="Age">
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone" placeholder="Phone number">
+
+        <label>Class</label>
+        <input type="number" id="stdClass" placeholder="Class">
+
+        <label>Grade</label>
+        <input type="text" id="grade" placeholder="Grade">
+
+        <button id="btnSave">Save Student Profile</button>
+
+
+      </div>
+
+      <div class="tableSec">
+        <div class="filters">
+          <input type="search" id="search" placeholder=" Search name...">
+          <input type="number" id="filterClass" placeholder="Class">
+          <input type="text" id="filterGrade" placeholder="Grade">
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Phone</th>
+                <th>Class</th>
+                <th>Grade</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>Student System</h3>
+        <p>Maareynta xogta ardayda oo fudud oo casri ah.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" class="icon-fb"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://github.com" target="_blank" class="icon-gh"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" class="icon-in"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://twitter.com" target="_blank" class="icon-tw"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Student Management System | Designed by <strong>Ikraam</strong></p>
+    </div>
+  </footer>
+  <script src="student.js"></script>
+</body>
+
+</html>
